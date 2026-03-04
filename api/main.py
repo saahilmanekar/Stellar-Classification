@@ -103,7 +103,7 @@ def predict(data: PredictRequest):
         pred_numeric = model.predict(X_scaled)
 
         # Convert numeric label back to class name (eg: [0] -> "Galaxy")
-        class_mapping = {0: "STAR", 1: "GALAXY", 2: "QSO"}
+        class_mapping = {0: "GALAXY", 1: "QSO", 2: "STAR"}
         pred_class = class_mapping[int(pred_numeric[0])]
 
         # Prediction probability/confidence
